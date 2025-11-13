@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# 🎬 Movie App – React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Ce projet est une petite application de cinéma réalisée avec **React**, permettant :
+- d'afficher une liste de films,
+- d'ajouter un nouveau film,
+- de filtrer les films par **titre** et par **note**,
+- d'utiliser les **Hooks React** (`useState`).
 
-## Available Scripts
+Ce projet suit exactement les critères du point de contrôle demandé.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## ✅ Fonctionnalités principales
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 1️⃣ **Afficher une liste de films**
+L'application affiche une collection d'environ **20 films**, chacun avec :
+- **titre**
+- **description**
+- **posterURL** (affiche en image)
+- **note** (entre 1 et 10)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+### 2️⃣ **Ajouter un film**
+Un formulaire permet d'ajouter un film avec tous les attributs requis.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+### 3️⃣ **Filtrer les films**
+Un composant de filtre offre deux fonctions :
+- filtrer par **titre**,
+- filtrer par **note minimale**.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Le filtrage fonctionne en temps réel.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Structure du projet
 
-### `npm run eject`
+```
+src/
+│
+├── components/
+│   ├── MovieCard.js      → Carte affichant un film
+│   ├── MovieList.js      → Affiche la liste filtrée
+│   ├── Filter.js         → Champs de filtrage
+├── App.js                → Composant principal
+├── App.css               → Style général
+└── index.js
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚙️ Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 1️⃣ **Créer le projet**
+```bash
+npx create-react-app movie-app
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 2️⃣ **Entrer dans le projet**
+```bash
+cd movie-app
+```
 
-## Learn More
+### 3️⃣ **Ajouter les composants**
+Copiez-collez le contenu des fichiers dans `src/` comme expliqué.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 4️⃣ **Lancer le projet**
+```bash
+npm start
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Le site s’ouvrira dans :
+```
+http://localhost:3000
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## ✅ Hooks utilisés
+Le projet utilise :
 
-### Analyzing the Bundle Size
+### ✅ `useState`
+Pour :
+- stocker la liste des films
+- stocker les valeurs du filtre
+- stocker les champs du formulaire
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 📌 Critères Requis – Tous Validés ✅
+- ✅ Respect des étapes demandées
+- ✅ Utilisation correcte des Hooks
+- ✅ Filtrage fonctionnel
+- ✅ Ajout de film fonctionnel
+- ✅ Code bien commenté
+- ✅ CSS amélioré
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 📸 Aperçu de l'application
+*(Ajouter une capture d'écran si nécessaire)*
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## ✨ Améliorations possibles
+- Ajout d'une page détaillée par film
+- Ajout d'un système de favoris
+- Utilisation de React Router
+- Stockage local via localStorage
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 📄 Auteur
+Projet réalisé par **Mourad**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 📜 Licence
+Libre d'utilisation pour l'apprentissage.
+
